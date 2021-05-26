@@ -22,3 +22,58 @@ Sets focus to input, if any
 Reject Promise with text "TextGameEngine: Line removed before resolve"
 
 used by [TextGameEngine.clear()](TextGameEngine#TextGameEngineclear)
+
+# LineText
+Created by [TextGameEngine.print()](TextGameEngine#TextGameEngineprint)
+``` ts
+const line = LineText(text: string, newParagraph: boolean, styles: TextStyles)
+```
+
+# LineGetNum
+Created by [TextGameEngine.num()](TextGameEngine#TextGameEnginenum)
+``` ts
+const line = LineGetNum(min: number | null, max: number | null)
+```
+
+# LineGetText
+Created by [TextGameEngine.text()](TextGameEngine#TextGameEnginetext)
+``` ts
+const line = LineGetText(min: number, max: number, trimSpaces: boolean, allowSpaces: boolean)
+```
+
+# LineChoose
+Created by [TextGameEngine.choose()](TextGameEngine#TextGameEnginechoose)
+``` ts
+const line = LineChoose(options: (string | number)[], newLine: boolean, removeNotChosen: boolean, styles: TextStyles)
+```
+
+# TextStyles
+Class that contains user styles and formats text
+
+## TextStyles.style()
+Formats text and return HTMLDivElement with text
+``` ts
+const textDiv = textStyles.style(text: string)
+```
+
+## TextStyles.setStyles()
+Sets new styles, convert strings into [StyledText](Non-export-classes#StyledText)
+``` ts
+textStyles.setStyles(styles: string[])
+```
+
+# StyledText
+Class that contain text and its style
+Field       | Default
+------------|-------
+italic      | false
+bold        | false
+underline   | false
+color       | ""
+text        | ""
+clearPrev   | false
+
+_clearPrev_ - used by parser
+
+
+
