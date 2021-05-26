@@ -43,4 +43,17 @@ tge.clear(); // remove all lines
 tge.clear(5); // remove 5 lines
 ```
 
+## Await and async
+When you write functions, don't forget about **await** and **async**
+``` ts
+async function askQuestion(question: string) 
+{
+	tge.print(question);
+	const answer = await tge.text();
+	return answer;
+}
+tge.print("Hello!")
+const answer = await askQuestion("Enter your name:");
+```
+
 
