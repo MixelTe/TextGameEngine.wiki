@@ -10,12 +10,12 @@ Returns main HTMLDivElement.
 ``` ts
 const mainDiv = tge.init(titles: Titles, appendToBody: boolean);
 ```
-Parameter    | Default      | Description
--------------|--------------|-------------
-titles       | new Titles() | All titles
-appendToBody | true         | append main HTMLDivElement to body
+Parameter    | Default           | Description
+-------------|-------------------|-------------
+titles       | new [[Titles]]\() | All titles
+appendToBody | true              | append main HTMLDivElement to body
 
-
+# Interaction with the player
 ## TextGameEngine.print()
 Print text.
 ``` ts
@@ -65,7 +65,7 @@ options         |         | Options to choose
 everyAtNewLine  | false   | Show every option on new line
 removeNotChosen | false   | Remove not chosen options after choice
 
-
+# Useful methods
 ## TextGameEngine.wait()
 Pause the game for a while.
 ``` ts
@@ -83,3 +83,9 @@ tge.clear(lineCount: number);
 Parameter | Default | Description
 ----------|---------|-------------
 lineCount | -1      | Line count to remove, -1 to remove all lines
+
+# Styles and formatting
+## TextGameEngine.setStyles()
+```ts
+TextGameEngine.setStyles(styles: string[], useStyles: boolean)
+```
