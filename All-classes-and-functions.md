@@ -1,5 +1,16 @@
 # TextGameEngine
 
+## TextGameEngine.init()
+Returns main HTMLDivElement.
+``` ts
+const mainDiv = tge.init(titles: Titles, appendToBody: boolean);
+```
+Parameter    | Default      | Description
+-------------|--------------|-------------
+titles       | new Titles() | text to print
+appendToBody | true         | add space before text
+
+
 ## TextGameEngine.print()
 Print text.
 ``` ts
