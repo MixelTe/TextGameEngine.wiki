@@ -57,7 +57,7 @@ const textDiv = textStyles.style(text: string)
 ```
 
 ## TextStyles.setStyles()
-Sets new styles, convert strings into [StyledText](Non-export-classes#StyledText)
+Sets new styles, converts strings into [StyledText](Non-export-classes#StyledText)
 ``` ts
 textStyles.setStyles(styles: string[])
 ```
