@@ -1,4 +1,10 @@
 # TextGameEngine
+
+## Constructor
+``` ts
+const tge = new TextGameEngine()
+```
+
 ## TextGameEngine.init()
 Returns main HTMLDivElement.
 ``` ts
