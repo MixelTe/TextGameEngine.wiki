@@ -1,5 +1,9 @@
 # TextGameEngine
 
+* [Interaction with the player](#Interaction-with-the-player)
+* [Useful methods](#Useful-methods)
+* [Styles and formatting](#Styles-and-formatting)
+
 ## Constructor
 ``` ts
 const tge = new TextGameEngine()
