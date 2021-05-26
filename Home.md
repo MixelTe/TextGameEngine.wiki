@@ -4,4 +4,4 @@ Welcome to the TextGameEngine wiki!
 
 [[Text formatting]]
 
-[[All classes and functions]]
+[[Full documentation]]
