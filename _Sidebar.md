@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Text formatting]]
 * [[All classes and functions]]
 * * [[TextGameEngine]]
 * * [[Titles]]
