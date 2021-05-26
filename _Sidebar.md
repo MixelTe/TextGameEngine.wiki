@@ -1,4 +1,4 @@
 * [[Home]]
-* [[All clases and functions]]
+* [[All classes and functions]]
 * * [[TextGameEngine]]
 * * [[Titles]]
