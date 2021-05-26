@@ -1,6 +1,6 @@
 * [[Home]]
 * [[How to use]]
 * [[Text formatting]]
-* [[All classes and functions]]
+* [[Full documentation]]
 * * [[TextGameEngine]]
 * * [[Titles]]
