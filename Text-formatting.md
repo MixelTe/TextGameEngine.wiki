@@ -18,7 +18,7 @@ Set your own styles and colors:
 ```ts
 TextGameEngine.setStyles(styles: string[], useStyles: boolean)
 ```
-Call before _TextGameEngine.init_ if you want to use formatting in headers.
+Call before [TextGameEngine.init()](TextGameEngine#TextGameEngineinit) if you want to use formatting in headers.
 
 _useStyles_ - default true, set to false to disable text formatting
 
