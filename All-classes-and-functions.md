@@ -20,7 +20,7 @@ Parameter | Default | Description
 ----------|---------|-------------
 min       | null    | Min number, null - no limit
 max       | null    | Max number, null - no limit
-useChoose | true    | Use [TextGameEngine.choose()](##TextGameEngine.choose()) if there are less then 16 int options
+useChoose | true    | Use [TextGameEngine.choose()](#TextGameEngine.choose()) if there are less then 16 int options
 
 
 ## TextGameEngine.text()
