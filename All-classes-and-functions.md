@@ -7,8 +7,8 @@ const mainDiv = tge.init(titles: Titles, appendToBody: boolean);
 ```
 Parameter    | Default      | Description
 -------------|--------------|-------------
-titles       | new Titles() | text to print
-appendToBody | true         | add space before text
+titles       | new Titles() | All titles
+appendToBody | true         | append main HTMLDivElement to body
 
 
 ## TextGameEngine.print()
