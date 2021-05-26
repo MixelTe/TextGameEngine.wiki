@@ -89,7 +89,17 @@ Parameter | Default | Description
 lineCount | -1      | Line count to remove, -1 to remove all lines
 
 # Styles and formatting
+### [[Text formatting]]
 ## TextGameEngine.setStyles()
 ```ts
-TextGameEngine.setStyles(styles: string[], useStyles: boolean)
+tge.setStyles(styles: string[], useStyles: boolean)
+```
+Parameter | Default | Description
+----------|---------|-------------
+styles    |         | List of styles
+useStyles | true    | Enable text formatting
+
+Disable text formatting:
+```ts
+tge.setStyles([], false)
 ```
