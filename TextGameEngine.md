@@ -30,6 +30,7 @@ Parameter    | Default | Description
 text         | ""      | text to print
 newParagraph | false   | add space before text
 
+![LineText](https://github.com/MixelTe/TextGameEngine/blob/master/docs/LineText.png)
 
 ## TextGameEngine.num()
 Ask player for a number
@@ -42,6 +43,7 @@ min       | null    | Min number, null - no limit
 max       | null    | Max number, null - no limit
 useChoose | true    | Use [TextGameEngine.choose()](#TextGameEnginechoose) if there are less then 16 int options
 
+![LineGetNum](https://github.com/MixelTe/TextGameEngine/blob/master/docs/LineGetNum.png)
 
 ## TextGameEngine.text()
 Ask player for a text
@@ -55,6 +57,7 @@ max         | -1      | Max text length, -1 - no limit
 allowSpaces | true    | Allow typing spaces
 trimSpaces  | true    | Trim spaces after finishing input
 
+![LineText](https://github.com/MixelTe/TextGameEngine/blob/master/docs/LineGetText.png)
 
 ## TextGameEngine.choose()
 Ask player to choose one of the options
@@ -69,6 +72,7 @@ options         |         | Options to choose
 everyAtNewLine  | false   | Show every option on new line
 removeNotChosen | false   | Remove not chosen options after choice
 
+![LineChoose](https://github.com/MixelTe/TextGameEngine/blob/master/docs/LineChoose.png)
 # Useful methods
 ## TextGameEngine.wait()
 Pause the game for a while.
