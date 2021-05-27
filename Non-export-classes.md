@@ -62,10 +62,10 @@ Sets new styles, converts strings into [StyledText](Non-export-classes#StyledTex
 textStyles.setStyles(styles: string[])
 ```
 
-## TextStyles.removeFormating()
+## TextStyles.removeFormatting()
 Removes formatting symbols from string
 ``` ts
-const text = textStyles.removeFormating(text: string)
+const text = textStyles.removeFormatting(text: string)
 ```
 
 # StyledText
