@@ -62,6 +62,12 @@ Sets new styles, converts strings into [StyledText](Non-export-classes#StyledTex
 textStyles.setStyles(styles: string[])
 ```
 
+## TextStyles.removeFormating()
+Removes formatting symbols from string
+``` ts
+const text = textStyles.removeFormating(text: string)
+```
+
 # StyledText
 Class that contain text and its style
 Field       | Default
@@ -72,8 +78,10 @@ underline   | false
 color       | ""
 text        | ""
 clearPrev   | false
+link        | ""
 
 _clearPrev_ - used by parser
+
 
 
 
