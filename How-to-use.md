@@ -59,19 +59,18 @@ const answer = await askQuestion("Enter your name:");
 ## Add information
 You can add html to the info popup
 
-Get element where you can add yours
+### Get element where you can add yours
 ``` ts
 const infDiv = tge.getInfDiv();
 ```
-Add a description of the game
+### Add a description of the game
 ``` ts
 const div = document.createElement("div");
 infDiv.appendChild(div);
 div.innerText = "A game about a brave knight and a beautiful princess";
 ```
 
-
-Open info popup, for example on start
+### Open info popup, for example on start
 ``` ts
 tge.openInf();
 ```
