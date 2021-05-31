@@ -5,10 +5,10 @@ Class that contain all titles. Used in [TextGameEngine.init()](TextGameEngine#Te
 const titles = new Titles();
 titles.title = "Name of your game";
 //or
-const titles = new Titles(title, tapToCon);
+const titles = new Titles(title, tapToCon, version);
 ```
 Field    | Description
 ---------|--------------
-title    | Title at the top of the page
-tapToCon | Text "Tap to continue" when called [TextGameEngine.wait()](TextGameEngine#TextGameEnginewait) with -1
-version  | Engine version. Assign an empty string to remove version tag from page.
+title    | Title at the top of the page and in the info pop-up
+tapToCon | Text "Tap to continue" when called [TextGameEngine.wait()](TextGameEngine#TextGameEnginewait)
+version  | Game version, displayed in information pop-up
