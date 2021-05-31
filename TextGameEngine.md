@@ -2,6 +2,7 @@
 
 * [Interaction with the player](#Interaction-with-the-player)
 * [Useful methods](#Useful-methods)
+* [Info pop-up](#Info-pop-up)
 * [Styles and formatting](#Styles-and-formatting)
 
 ## Constructor
@@ -91,6 +92,24 @@ tge.clear(lineCount: number);
 Parameter | Default | Description
 ----------|---------|-------------
 lineCount | -1      | Line count to remove, -1 to remove all lines
+
+
+# Info pop-up
+You can add any html element to the info pop-up
+## TextGameEngine.getInfDiv()
+Get element where you can add yours
+``` ts
+const infDiv = tge.getInfDiv();
+```
+
+## TextGameEngine.openInf()
+Open info popup, for example on start
+``` ts
+tge.openInf();
+```
+
+![Popup](https://github.com/MixelTe/TextGameEngine/blob/master/docs/popup.png)
+
 
 # Styles and formatting
 ### [[Text formatting]]
