@@ -17,12 +17,14 @@ tge.init();
 ### Print some text to the player
 ``` ts
 tge.print("Welcome to the Text Game!");
+tge.print("New Paragraph", true);
+tge.print(); //Empty line
 ```
 ### Ask the player for a text or number
 If you don't use **await** you wont get player answer
 ``` ts
 const num = await tge.num();
-const num = await tge.text();
+const text = await tge.text();
 ```
 ### Ask the player to choose something
 Don't forget about **await**
